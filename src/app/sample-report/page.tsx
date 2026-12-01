@@ -7,7 +7,6 @@ import { CtaBand } from "@/components/sections/CtaBand";
 import { cn } from "@/lib/cn";
 import { site } from "@/lib/site";
 import valve from "@/assets/sample-report/valve.jpg";
-import gauge from "@/assets/sample-report/gauge.jpg";
 import logbook from "@/assets/sample-report/logbook.jpg";
 
 export const metadata: Metadata = {
@@ -31,7 +30,6 @@ const checklist: { item: string; result: Result; note: string }[] = [
 
 const photos = [
   { src: valve, caption: "Main control valve", alt: "Main sprinkler control valve, open and locked with a tamper switch" },
-  { src: gauge, caption: "Pressure gauge", alt: "System pressure gauge" },
   { src: logbook, caption: "Logbook entry, made on site", alt: "Logbook entry dated 09/28/26 at the riser", proof: true },
 ];
 
@@ -164,13 +162,13 @@ export default function SampleReportPage() {
 
               {/* Photos */}
               <h3 className="mt-10 font-mono text-xs uppercase tracking-eyebrow text-slate">Photos from this visit</h3>
-              <div className="mt-3 grid gap-4 sm:grid-cols-2 lg:grid-cols-[1fr_1fr_1.55fr]">
+              <div className="mt-3 grid gap-4 sm:grid-cols-2 lg:grid-cols-[1fr_1.55fr]">
                 {photos.map((p) => (
                   <figure key={p.caption}>
                     <Image
                       src={p.src}
                       alt={p.alt}
-                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                      sizes="(max-width: 640px) 100vw, 50vw"
                       className="h-56 w-full rounded-xl object-cover"
                     />
                     <figcaption className="mt-2 flex items-center justify-between font-body text-sm font-medium text-navy">
