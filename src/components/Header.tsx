@@ -57,7 +57,7 @@ export function Header() {
             );
           })}
           <Link href="/book" className="btn btn-navy ml-2">
-            Get your first month free
+            Book a free walkthrough
           </Link>
         </nav>
 
@@ -95,7 +95,7 @@ export function Header() {
             onClick={() => setOpen(false)}
             className="btn btn-navy mt-3 w-full"
           >
-            Get your first month free
+            Book a free walkthrough
           </Link>
         </Container>
       </div>

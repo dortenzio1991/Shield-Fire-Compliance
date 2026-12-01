@@ -8,7 +8,7 @@ import { Reveal, RevealGroup, RevealItem } from "@/components/motion/Reveal";
 export const metadata: Metadata = {
   title: "Services",
   description:
-    "Independent, third-party inspection of sprinkler and standpipe systems under FDNY Certificates of Fitness S-12 and S-13. Monthly recurring. We inspect, we never repair.",
+    "Monthly sprinkler and standpipe inspections by an FDNY Certificate of Fitness holder, plus annual inspections, testing and repairs handled through Shield.",
 };
 
 const extras = [
@@ -24,8 +24,8 @@ const extras = [
   },
   {
     n: "07",
-    title: "Your contractor, your choice",
-    body: "We hand you the record. You choose who fixes it. We take no referral fees.",
+    title: "One company, one record",
+    body: "When something needs fixing, we handle it through Shield and close it out on the same record.",
   },
 ];
 
@@ -34,8 +34,8 @@ export default function ServicesPage() {
     <>
       <PageHero
         eyebrow="Services"
-        title="Independent verification, system by system."
-        intro="We check compliance. We never sell, install, or service the equipment we inspect. Every monthly visit produces the same photo-verified, on-record report."
+        title="Full sprinkler and standpipe compliance, system by system."
+        intro="Monthly inspections, annual testing and repairs, handled by one accountable company. Every visit produces the same photo verified, on record report."
       />
 
       <section className="bg-paper py-20 sm:py-24">
@@ -84,18 +84,17 @@ export default function ServicesPage() {
         <Container>
           <div className="mx-auto max-w-2xl text-center">
             <Reveal>
-              <span className="eyebrow">The line we don&apos;t cross</span>
+              <span className="eyebrow">Our standard</span>
             </Reveal>
             <Reveal delay={0.05}>
               <h2 className="mt-5 font-display text-3xl font-bold leading-tight tracking-tight text-paper sm:text-4xl">
-                We will never quote you a repair.
+                We will never quote you work you don&apos;t need.
               </h2>
             </Reveal>
             <Reveal delay={0.1}>
               <p className="mt-5 font-body text-lg leading-relaxed text-paper/70">
-                If something fails, we tell you exactly what and why, and hand
-                you a record you can take to any licensed contractor. That&apos;s
-                the whole point of independent.
+                If something fails, we show you exactly what and why, with
+                photos, before anything is quoted. You approve every repair.
               </p>
             </Reveal>
           </div>
@@ -106,12 +105,13 @@ export default function ServicesPage() {
         <Container>
           <div className="rounded-2xl border border-hairline bg-white p-6 shadow-card sm:p-8">
             <h3 className="font-display text-lg font-semibold text-navy">
-              What we don&apos;t do
+              How testing and repairs work
             </h3>
             <p className="mt-3 max-w-3xl font-body text-[15px] leading-relaxed text-slate">
-              Repairs, maintenance, and system testing beyond visual inspection
-              are performed by licensed Master Fire Suppression Piping
-              Contractors or Master Plumbers. We inspect only.
+              Testing, maintenance and repairs are performed by licensed Master
+              Fire Suppression Piping Contractors or Master Plumbers, as NYC law
+              requires. Shield schedules the work, manages it, and keeps it on
+              your record, so you deal with one company.
             </p>
           </div>
         </Container>

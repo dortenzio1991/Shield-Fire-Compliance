@@ -5,15 +5,15 @@ import { Reveal, RevealGroup, RevealItem } from "@/components/motion/Reveal";
 
 const doList = [
   "Monthly visual inspection of sprinkler and standpipe systems",
-  "Signed log book entry at the riser, kept at the building as FDNY requires",
-  "A report after every visit, with photos of each checkpoint and of the signed log book",
+  "Signed logbook entry at the riser, kept at the building as FDNY requires",
+  "A same day report after every visit, with photos of each checkpoint and of the signed logbook",
   "Same-day notice of any deficiency",
-  "A clear deficiency record for the licensed contractor you choose",
+  "Annual inspections, testing and repairs handled through Shield when you need them",
 ];
 
 const neverList = [
-  "Sell or perform repairs on what we inspect",
-  "Take referral fees from contractors",
+  "Miss a month without telling you",
+  "Quote work your building does not need",
   "Skip a visit or log one that didn't happen",
   "Sit on a deficiency",
   "Find extra work to bill you for",

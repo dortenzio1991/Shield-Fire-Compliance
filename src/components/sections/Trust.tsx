@@ -3,10 +3,10 @@ import { Eyebrow } from "@/components/ui/Eyebrow";
 import { Reveal } from "@/components/motion/Reveal";
 
 const stats = [
-  { v: "100%", k: "Independent, third party" },
-  { v: "$0", k: "Earned on repairs" },
-  { v: "Every visit", k: "Photo-verified report" },
-  { v: "S-12 · S-13", k: "FDNY Certificates of Fitness" },
+  { v: "Same day", k: "Report after every visit" },
+  { v: "5 boroughs", k: "Service area" },
+  { v: "Every visit", k: "Photo verified" },
+  { v: "FDNY", k: "Certificates of Fitness" },
 ];
 
 export function Trust() {
@@ -20,22 +20,22 @@ export function Trust() {
             </Reveal>
             <Reveal delay={0.05}>
               <h2 className="mt-5 font-display text-3xl font-bold leading-tight tracking-tight text-navy sm:text-[2.6rem]">
-                Independence isn&apos;t a slogan. It&apos;s the whole model.
+                Reliability isn&apos;t a slogan. It&apos;s the whole model.
               </h2>
             </Reveal>
             <Reveal delay={0.1}>
               <p className="mt-5 font-body text-lg leading-relaxed text-slate">
-                Shield Fire Compliance is a Brooklyn company that inspects
-                sprinkler and standpipe systems in Brooklyn, Queens, and
-                Manhattan under FDNY Certificates of Fitness. We hold no repair
-                contracts, no equipment lines, and no referral arrangements.
+                Shield Fire Compliance is a Brooklyn company serving buildings
+                in all five boroughs. Property managers keep telling us the same
+                thing: vendors who don&apos;t show, and no way to confirm the
+                monthly inspection actually happened.
               </p>
             </Reveal>
             <Reveal delay={0.15}>
               <blockquote className="mt-8 border-l-2 border-gold pl-5 font-display text-xl font-medium leading-snug text-navy">
-                &ldquo;The moment an inspector has something to sell you, the
-                inspection stops being independent. We built Shield to be the
-                exception.&rdquo;
+                &ldquo;Most managers have no way to confirm the monthly
+                inspection actually happened. Closing that gap is the whole
+                point of Shield.&rdquo;
                 <cite className="mt-3 block font-body text-sm font-normal not-italic text-slate">
                   Alex Dortenzio, Founder
                 </cite>

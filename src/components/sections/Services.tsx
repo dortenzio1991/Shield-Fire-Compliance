@@ -18,12 +18,12 @@ export const services = [
   {
     icon: FileBadge,
     title: "Certified inspection",
-    body: "Performed under FDNY Certificates of Fitness S-12 and S-13, with the signed record kept on site as FDNY requires.",
+    body: "Performed by an FDNY Certificate of Fitness holder, with the logbook entry kept on site as FDNY requires.",
   },
   {
     icon: CalendarClock,
-    title: "Recurring monthly visits",
-    body: "A standing monthly schedule that keeps your inspection record continuous.",
+    title: "Annual testing and repairs",
+    body: "Annual inspections, main drain and backflow testing, and repairs handled through Shield and kept on the same record.",
   },
 ];
 
@@ -38,7 +38,7 @@ export function Services() {
             </Reveal>
             <Reveal delay={0.05}>
               <h2 className="mt-5 font-display text-3xl font-bold leading-tight tracking-tight text-navy sm:text-[2.6rem]">
-                Independent verification, system by system.
+                Full sprinkler and standpipe compliance, system by system.
               </h2>
             </Reveal>
           </div>

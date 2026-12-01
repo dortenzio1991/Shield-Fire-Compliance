@@ -7,7 +7,7 @@ import { Reveal } from "@/components/motion/Reveal";
 export const metadata: Metadata = {
   title: "Book an inspection",
   description:
-    "Book an independent sprinkler and standpipe compliance inspection under an FDNY Certificate of Fitness. Tell us your site and we confirm scope and scheduling within one business day.",
+    "Book a free walkthrough of your sprinkler and standpipe systems. Tell us about your site and we confirm scope and pricing within one business day.",
 };
 
 const afterSteps = [
@@ -24,7 +24,7 @@ const afterSteps = [
   {
     n: "3",
     title: "Inspect and report",
-    body: "We inspect, sign the log book on site, and email your photo-verified report.",
+    body: "We inspect, sign the logbook on site, and email your photo-verified report.",
   },
 ];
 
@@ -34,7 +34,7 @@ export default function BookPage() {
       <PageHero
         eyebrow="Book an inspection"
         title="Tell us about your site."
-        intro="Fill in the details below and we'll confirm scope, pricing, and scheduling within one business day. Your first month of monthly recurring inspection is free."
+        intro="Fill in the details below and we'll confirm scope, pricing, and scheduling within one business day. We start with a free walkthrough of your riser room and a written proposal."
       />
 
       <section className="bg-paper py-20 sm:py-24">

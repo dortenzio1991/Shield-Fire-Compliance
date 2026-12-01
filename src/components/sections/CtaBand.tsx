@@ -22,20 +22,20 @@ export function CtaBand() {
               Get a monthly record you can check.
             </h2>
             <p className="mt-5 max-w-xl font-body text-lg leading-relaxed text-paper/70">
-              Start with a free month of sprinkler and standpipe inspection.
-              Signed on site, photo verified, and in your inbox after every
-              visit. From $99 per month after that.
+              Start with a free walkthrough of your riser room and a written
+              proposal. Every visit after that is logged on site, photo
+              verified, and in your inbox the same day. From $99 per month.
             </p>
             <div className="mt-9 flex flex-wrap items-center justify-center gap-4">
               <Link href="/book" className="btn btn-primary px-6 py-3.5 text-base">
-                Get your first month free
+                Book a free walkthrough
               </Link>
               <Link href="/how-it-works" className="btn btn-on-dark px-6 py-3.5 text-base">
                 See how it works
               </Link>
             </div>
             <p className="mt-8 font-mono text-xs uppercase tracking-eyebrow text-paper/45">
-              Verified compliance. Zero conflict.
+              Inspections you can verify.
             </p>
           </div>
         </Reveal>

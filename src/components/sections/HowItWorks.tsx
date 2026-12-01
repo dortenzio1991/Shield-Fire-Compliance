@@ -11,17 +11,17 @@ export const steps = [
   {
     n: "02",
     title: "Inspect on site",
-    body: "An FDNY Certificate of Fitness holder performs the monthly visual inspection and signs the log book at the riser.",
+    body: "An FDNY Certificate of Fitness holder performs the monthly visual inspection and signs the logbook at the riser.",
   },
   {
     n: "03",
     title: "Photo-verified report",
-    body: "Every checkpoint is marked pass or fail and photographed, along with the signed log book. Any deficiency is reported to you the same day.",
+    body: "Every checkpoint is marked pass or fail and photographed, along with the signed logbook. Any deficiency is reported to you the same day.",
   },
   {
     n: "04",
     title: "Your records",
-    body: "We email you the report after every visit, and we keep one point of contact across all of your buildings. The official record stays on the premises for at least three years, as FDNY requires.",
+    body: "We email you the report the same day as every visit, and we keep one point of contact across all of your buildings. The official record stays on the premises for at least three years, as FDNY requires.",
   },
 ];
 

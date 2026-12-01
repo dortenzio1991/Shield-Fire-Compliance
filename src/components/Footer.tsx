@@ -16,7 +16,7 @@ const columns = [
     title: "Get started",
     links: [
       { label: "Pricing", href: "/pricing" },
-      { label: "Get your first month free", href: "/book" },
+      { label: "Book a free walkthrough", href: "/book" },
     ],
   },
 ];
@@ -31,7 +31,7 @@ export function Footer() {
             <Logo variant="dark" />
             <p className="mt-5 max-w-xs font-body text-sm leading-relaxed text-paper/60">
               {site.promise} Monthly sprinkler and standpipe inspection under
-              FDNY Certificates of Fitness S-12 #{site.s12} and S-13 #{site.s13}.
+              FDNY Certificates of Fitness #{site.s12} (sprinkler) and #{site.s13} (standpipe).
               Fully insured.
             </p>
           </div>

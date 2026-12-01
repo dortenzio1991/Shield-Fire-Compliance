@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     "sprinkler inspection",
     "standpipe inspection",
     "Certificate of Fitness",
-    "independent fire inspection",
+    "fire sprinkler inspection NYC",
     "NYC fire compliance",
   ],
   openGraph: {

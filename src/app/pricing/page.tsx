@@ -8,7 +8,7 @@ import { Reveal } from "@/components/motion/Reveal";
 export const metadata: Metadata = {
   title: "Pricing",
   description:
-    "Honest, published pricing for independent monthly sprinkler and standpipe inspections in Brooklyn, Queens, and Manhattan. From $99 per month. No hidden quotes.",
+    "Published starting prices for monthly sprinkler and standpipe inspections across all five NYC boroughs. From $99 per month. Final price after a free walkthrough.",
 };
 
 const faqs = [
@@ -21,8 +21,8 @@ const faqs = [
     a: "Each building gets its own monthly schedule and rate. Several buildings are billed together, with one point of contact.",
   },
   {
-    q: "What's never included",
-    a: "No repairs, no equipment sales, no service contracts, because we hold no financial stake in any finding.",
+    q: "Annual inspections, testing and repairs",
+    a: "Quoted separately and in writing before any work is done.",
   },
 ];
 
@@ -31,7 +31,7 @@ export default function PricingPage() {
     <>
       <PageHero
         eyebrow="Pricing"
-        title="Straightforward pricing for an independent record."
+        title="Straightforward pricing for a record you can check."
         intro="You see the rate before you book. The tiers below are our published starting points, with no hidden quotes and no pressure."
       />
 

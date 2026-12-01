@@ -9,7 +9,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Shield Fire Compliance exists to remove the conflict of interest from fire compliance: independent, third-party FDNY inspections of sprinkler and standpipe systems, with zero financial stake in any finding.",
+    "Shield Fire Compliance gives NYC property managers and boards a monthly sprinkler and standpipe inspection they can verify, and one accountable company for testing and repairs.",
 };
 
 export default function AboutPage() {
@@ -17,8 +17,8 @@ export default function AboutPage() {
     <>
       <PageHero
         eyebrow="About"
-        title="Built to remove the conflict of interest from fire compliance."
-        intro="Shield exists for one reason: the company that inspects your fire-protection systems shouldn't be the same one selling you the fix."
+        title="Built because managers couldn&apos;t prove the inspection happened."
+        intro="Shield exists so property managers and boards get a monthly inspection they can verify, and one accountable company for everything that follows."
       />
 
       <section className="bg-paper py-20 sm:py-24">
@@ -28,13 +28,13 @@ export default function AboutPage() {
               <div>
                 <span className="eyebrow">The problem</span>
                 <h2 className="mt-5 font-display text-2xl font-bold tracking-tight text-navy sm:text-3xl">
-                  Inspection and sales don&apos;t mix.
+                  The visit you can&apos;t confirm.
                 </h2>
                 <p className="mt-5 font-body text-[17px] leading-relaxed text-slate">
-                  Most buildings use a full service vendor that both inspects and
-                  repairs. Many of them do good work. But when the same company
-                  finds the problem and quotes the fix, you are trusting a report
-                  written by an interested party.
+                  Most buildings already have a sprinkler company doing the
+                  monthly. Many do good work. But too often the visit is late,
+                  skipped, or logged without anyone on site, and the manager has
+                  no way to tell.
                 </p>
               </div>
             </Reveal>
@@ -42,14 +42,12 @@ export default function AboutPage() {
               <div>
                 <span className="eyebrow">Our answer</span>
                 <h2 className="mt-5 font-display text-2xl font-bold tracking-tight text-navy sm:text-3xl">
-                  An inspector with nothing to sell.
+                  A record you can check.
                 </h2>
                 <p className="mt-5 font-body text-[17px] leading-relaxed text-slate">
-                  We only inspect and document, under FDNY Certificates of
-                  Fitness S-12 and S-13. We hold no repair contracts, no service
-                  agreements, and no equipment partnerships. Every visit is
-                  signed in the log book on site and backed by photos in your
-                  report.
+                  Every visit gets a logbook entry on site and a photo verified
+                  report the same day. When testing or repairs are needed, we
+                  handle them through Shield and keep them on the same record.
                 </p>
               </div>
             </Reveal>
@@ -80,9 +78,8 @@ export default function AboutPage() {
                   Alex Dortenzio, Founder
                 </h2>
                 <p className="mt-4 font-body text-[17px] leading-relaxed text-slate">
-                  Alex holds FDNY Certificates of Fitness S-12 for sprinkler
-                  systems (#{site.s12}) and S-13 for standpipe systems (#
-                  {site.s13}) and performs Shield&apos;s inspections himself.
+                  Alex holds FDNY Certificates of Fitness for sprinklers and
+                  standpipes and performs Shield&apos;s inspections himself.
                   Before Shield, he spent his career in B2B operations and
                   account management, most recently as Director of Demand
                   Platform Operations at OpenX. He started Shield to give

@@ -9,13 +9,13 @@ import { Reveal } from "@/components/motion/Reveal";
 export const metadata: Metadata = {
   title: "How it works",
   description:
-    "How Shield runs your monthly inspection: schedule, inspect on site under an FDNY Certificate of Fitness, sign the log book, and send a photo-verified report after every visit.",
+    "How Shield runs your monthly inspection: schedule, inspect on site under an FDNY Certificate of Fitness, sign the logbook, and send a photo-verified report after every visit.",
 };
 
 const guarantees = [
-  "Photos of every checkpoint and of the signed log book",
+  "Photos of every checkpoint and of the signed logbook",
   "Pass or fail recorded for every checkpoint",
-  "A report emailed after every visit, alongside the signed log book kept on site",
+  "A report emailed after every visit, alongside the signed logbook kept on site",
   "Same-day deficiency notice",
 ];
 
@@ -24,7 +24,7 @@ export default function HowItWorksPage() {
     <>
       <PageHero
         eyebrow="How it works"
-        title="Four steps. One independent record."
+        title="Four steps. One record you can check."
         intro="Every inspection follows the same process, whether it's a single building or a portfolio, because consistency is what makes a compliance record defensible."
       />
 

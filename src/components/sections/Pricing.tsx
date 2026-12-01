@@ -26,12 +26,12 @@ export const tiers: Tier[] = [
     descriptor: "Single sprinkler riser",
     features: [
       "Monthly visual inspection of your sprinkler system",
-      "Log book signed on site",
-      "Photo-verified report after every visit",
+      "Logbook entry on site",
+      "Same day photo verified report",
       "Same-day deficiency notice",
-      "First month free",
+      "Free walkthrough and written proposal",
     ],
-    cta: "Get your first month free",
+    cta: "Book a free walkthrough",
     featured: false,
   },
   {
@@ -42,12 +42,12 @@ export const tiers: Tier[] = [
     descriptor: "Single riser plus standpipe",
     features: [
       "Monthly visual inspection of sprinkler and standpipe systems",
-      "Log book signed on site",
-      "Photo-verified report after every visit",
+      "Logbook entry on site",
+      "Same day photo verified report",
       "Same-day deficiency notice",
-      "First month free",
+      "Free walkthrough and written proposal",
     ],
-    cta: "Get your first month free",
+    cta: "Book a free walkthrough",
     featured: true,
   },
 ];
@@ -194,8 +194,7 @@ export function Pricing({
 
         <Reveal>
           <p className="mt-8 text-center font-mono text-xs uppercase tracking-eyebrow text-slate">
-            Every plan: no repairs sold · no referral fees · no stake in any
-            finding
+            Every plan: final price confirmed after a free walkthrough
           </p>
         </Reveal>
       </Container>

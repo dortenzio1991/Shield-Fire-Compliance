@@ -20,7 +20,7 @@ export function Hero() {
         {/* Left column — copy */}
         <div>
           <Reveal>
-            <span className="eyebrow">Zero conflict of interest</span>
+            <span className="eyebrow">Sprinkler and standpipe compliance</span>
           </Reveal>
 
           <Reveal delay={0.05}>
@@ -35,16 +35,16 @@ export function Hero() {
             <p className="mt-6 max-w-xl font-body text-lg leading-relaxed text-slate">
               NYC Fire Code requires a monthly inspection by an FDNY Certificate
               of Fitness holder. We show up when we say we will, sign your
-              on-site log book, and send you a report with photos proving the
-              visit happened. We only inspect, so we never have a reason to find
-              work that isn&apos;t there.
+              on-site logbook, and send you a report with photos proving the
+              visit happened. Annual inspections, testing and repairs are handled
+              through Shield too, so you have one accountable company.
             </p>
           </Reveal>
 
           <Reveal delay={0.15}>
             <div className="mt-9 flex flex-wrap items-center gap-x-6 gap-y-4">
               <Link href="/book" className="btn btn-primary px-6 py-3.5 text-base">
-                Get your first month free
+                Book a free walkthrough
               </Link>
               <Link
                 href="/how-it-works"
@@ -61,8 +61,8 @@ export function Hero() {
 
           <Reveal delay={0.2}>
             <p className="mt-8 font-mono text-xs uppercase tracking-eyebrow text-slate">
-              Photo verified · Signed on site · Report after every visit · FDNY
-              S-12 and S-13
+              Photo verified · Logged on site · Same day report · FDNY
+              Certificates of Fitness
             </p>
           </Reveal>
         </div>

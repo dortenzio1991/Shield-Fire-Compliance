@@ -7,17 +7,17 @@ const points = [
   {
     icon: ShieldCheck,
     title: "Certified and insured",
-    body: "Inspections are performed under FDNY Certificates of Fitness S-12 (sprinkler systems, #93607281) and S-13 (standpipe systems, #93635076). Shield is fully insured, and a certificate of insurance is available on request.",
+    body: "Inspections are performed by an FDNY Certificate of Fitness holder for sprinkler and standpipe systems. Shield is fully insured, and a certificate of insurance is available on request.",
   },
   {
     icon: Ban,
-    title: "No repairs. Ever.",
-    body: "We never perform or sell the work we recommend. If something needs fixing, you choose the licensed contractor.",
+    title: "One point of contact",
+    body: "Monthly inspections, annual testing and repairs, handled through Shield with one schedule and one invoice.",
   },
   {
     icon: FileCheck2,
     title: "Proof, not promises",
-    body: "Every report includes photos of what we inspected and of the signed log book, so you never have to take anyone's word that the visit happened.",
+    body: "Every report includes photos of what we inspected and of the signed logbook, so you never have to take anyone's word that the visit happened.",
   },
 ];
 
@@ -31,14 +31,14 @@ export function Idea() {
           </Reveal>
           <Reveal delay={0.05}>
             <h2 className="mt-5 font-display text-3xl font-bold leading-tight tracking-tight text-navy sm:text-[2.6rem]">
-              An inspector with nothing to sell you.
+              One company that shows up and proves it.
             </h2>
           </Reveal>
           <Reveal delay={0.1}>
             <p className="mt-5 font-body text-lg leading-relaxed text-slate">
-              We inspect and we document. We don&apos;t repair or maintain
-              systems, and we earn nothing from what the report says. That keeps
-              the finding honest and the conversation simple.
+              We inspect, we document, and we stay accountable for what comes
+              next. When your building needs annual testing or a repair, we
+              handle it and keep it on the same record.
             </p>
           </Reveal>
         </div>
