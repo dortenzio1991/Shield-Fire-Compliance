@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Check, Camera } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { Reveal } from "@/components/motion/Reveal";
@@ -63,6 +64,12 @@ export function VerifiedRecord() {
                   </div>
                 ))}
               </dl>
+            </Reveal>
+
+            <Reveal delay={0.2}>
+              <Link href="/sample-report" className="btn btn-on-dark mt-9 px-6 py-3.5 text-base">
+                View the full sample report
+              </Link>
             </Reveal>
           </div>
 

@@ -32,7 +32,7 @@ export function Hero() {
                 Book a free walkthrough
               </Link>
               <Link
-                href="#record"
+                href="/sample-report"
                 className="btn btn-on-dark group px-6 py-3.5 text-base"
               >
                 See a sample report
