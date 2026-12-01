@@ -7,15 +7,18 @@ const columns = [
   {
     title: "Company",
     links: [
-      { label: "About", href: "/about" },
-      { label: "How it works", href: "/how-it-works" },
       { label: "Services", href: "/services" },
+      { label: "How it works", href: "/how-it-works" },
+      { label: "About", href: "/about" },
+      { label: "Client login", href: "/client-login" },
     ],
   },
   {
     title: "Get started",
     links: [
       { label: "Pricing", href: "/pricing" },
+      { label: "FDNY violations", href: "/fdny-violations" },
+      { label: "Vendor onboarding", href: "/for-managers-and-boards#vendor-onboarding" },
       { label: "Book a free walkthrough", href: "/book" },
     ],
   },
@@ -30,9 +33,9 @@ export function Footer() {
           <div>
             <Logo variant="dark" />
             <p className="mt-5 max-w-xs font-body text-sm leading-relaxed text-paper/60">
-              {site.promise} Monthly sprinkler and standpipe inspection under
-              FDNY Certificates of Fitness #{site.s12} (sprinkler) and #{site.s13} (standpipe).
-              Fully insured.
+              {site.promise} FDNY Certificates of Fitness #{site.s12} (sprinkler)
+              and #{site.s13} (standpipe). Fully insured. Certificate of insurance
+              on request.
             </p>
           </div>
 

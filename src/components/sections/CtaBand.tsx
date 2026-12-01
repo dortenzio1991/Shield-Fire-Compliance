@@ -19,12 +19,11 @@ export function CtaBand() {
           <div className="mx-auto flex max-w-2xl flex-col items-center text-center">
             <ShieldMark variant="dark" className="h-12 w-auto" />
             <h2 className="mt-6 font-display text-3xl font-bold leading-tight tracking-tight text-paper sm:text-[2.6rem]">
-              Get a monthly record you can check.
+              See where your building stands.
             </h2>
             <p className="mt-5 max-w-xl font-body text-lg leading-relaxed text-paper/70">
-              Start with a free walkthrough of your riser room and a written
-              proposal. Every visit after that is logged on site, photo
-              verified, and in your inbox the same day. From $99 per month.
+              Book a free walkthrough of your riser room. You get a written
+              proposal, and you only pay once you decide to start.
             </p>
             <div className="mt-9 flex flex-wrap items-center justify-center gap-4">
               <Link href="/book" className="btn btn-primary px-6 py-3.5 text-base">

@@ -8,6 +8,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/services", priority: 0.8 },
     { path: "/pricing", priority: 0.8 },
     { path: "/about", priority: 0.6 },
+    { path: "/fdny-violations", priority: 0.8 },
+    { path: "/for-managers-and-boards", priority: 0.7 },
     { path: "/book", priority: 0.9 },
   ];
 

@@ -6,11 +6,20 @@ import { site } from "@/lib/site";
 
 type Errors = Partial<Record<"name" | "email" | "address", string>>;
 
-const services = [
-  "Sprinkler only (from $99/mo)",
-  "Sprinkler and standpipe (from $125/mo)",
-  "Several buildings",
-  "Not sure yet",
+const roles = [
+  "Property manager",
+  "Board member",
+  "Owner",
+  "Super or resident manager",
+  "Other",
+];
+
+const needs = [
+  "Monthly inspections",
+  "Annual inspection or testing",
+  "A repair or deficiency",
+  "An FDNY violation",
+  "Not sure",
 ];
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -20,7 +29,11 @@ const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const FORMSPREE_ID = process.env.NEXT_PUBLIC_FORMSPREE_ID || "xoevrkwq";
 const ENDPOINT = `https://formspree.io/f/${FORMSPREE_ID}`;
 
-export function BookingForm() {
+export function BookingForm({
+  variant = "default",
+}: {
+  variant?: "default" | "violation";
+}) {
   const [errors, setErrors] = useState<Errors>({});
   const [status, setStatus] = useState<
     "idle" | "submitting" | "success" | "error"
@@ -39,7 +52,7 @@ export function BookingForm() {
     if (!name) next.name = "Please enter your name.";
     if (!email) next.email = "Please enter your email.";
     else if (!EMAIL_RE.test(email)) next.email = "Enter a valid email address.";
-    if (!address) next.address = "Please enter the site address.";
+    if (!address) next.address = "Please enter the building address.";
 
     setErrors(next);
     if (Object.keys(next).length > 0) return;
@@ -79,8 +92,8 @@ export function BookingForm() {
           Request received.
         </h3>
         <p className="mt-3 font-body text-[15px] leading-relaxed text-slate">
-          Thanks, your request is in. We&apos;ll confirm scope, your monthly
-          rate, and a visit window within one business day.
+          Thanks. We received your request and will reach out within one
+          business day to set a time. If it&apos;s urgent, call {site.phone}.
         </p>
         <p className="mt-4 font-mono text-[11px] uppercase tracking-eyebrow text-slate">
           REC · RECEIVED · ON RECORD
@@ -142,7 +155,7 @@ export function BookingForm() {
 
       <div className="mt-5">
         <Field
-          label="Site address"
+          label="Building address"
           htmlFor="address"
           error={errors.address}
           required
@@ -159,31 +172,53 @@ export function BookingForm() {
         </Field>
       </div>
 
+      <input type="hidden" name="source" value={variant === "violation" ? "FDNY violation page" : "Website booking"} />
+
       <div className="mt-5 grid gap-5 sm:grid-cols-2">
-        <Field label="Service needed" htmlFor="service">
-          <select id="service" name="service" className={inputCls(false)}>
-            {services.map((s) => (
+        <Field label="Your role" htmlFor="role">
+          <select id="role" name="role" className={inputCls(false)}>
+            {roles.map((s) => (
               <option key={s}>{s}</option>
             ))}
           </select>
         </Field>
-        <Field label="Number of risers (if known)" htmlFor="risers">
-          <input
-            id="risers"
-            name="risers"
-            type="text"
-            inputMode="numeric"
-            placeholder="e.g. 2"
+        <Field label="What do you need" htmlFor="need">
+          <select
+            id="need"
+            name="need"
+            defaultValue={variant === "violation" ? "An FDNY violation" : undefined}
             className={inputCls(false)}
-          />
+          >
+            {needs.map((s) => (
+              <option key={s}>{s}</option>
+            ))}
+          </select>
         </Field>
       </div>
 
-      <div className="mt-5">
-        <Field label="Preferred start date" htmlFor="date">
-          <input id="date" name="date" type="date" className={inputCls(false)} />
-        </Field>
-      </div>
+      {variant === "violation" ? (
+        <div className="mt-5 grid gap-5 sm:grid-cols-2">
+          <Field label="Violation or summons number (optional)" htmlFor="violation">
+            <input id="violation" name="violation" type="text" className={inputCls(false)} />
+          </Field>
+          <Field label="Hearing date (optional)" htmlFor="hearing">
+            <input id="hearing" name="hearing" type="date" className={inputCls(false)} />
+          </Field>
+        </div>
+      ) : (
+        <div className="mt-5">
+          <Field label="Number of buildings" htmlFor="buildings">
+            <input
+              id="buildings"
+              name="buildings"
+              type="text"
+              inputMode="numeric"
+              placeholder="e.g. 1"
+              className={inputCls(false)}
+            />
+          </Field>
+        </div>
+      )}
 
       <div className="mt-5">
         <Field label="Additional notes" htmlFor="notes">
@@ -208,7 +243,7 @@ export function BookingForm() {
             Sending…
           </>
         ) : (
-          "Request booking"
+          "Request my walkthrough"
         )}
       </button>
 

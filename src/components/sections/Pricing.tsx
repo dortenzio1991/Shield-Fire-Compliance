@@ -194,7 +194,7 @@ export function Pricing({
 
         <Reveal>
           <p className="mt-8 text-center font-mono text-xs uppercase tracking-eyebrow text-slate">
-            Every plan: final price confirmed after a free walkthrough
+            Annual inspections, testing and repairs quoted separately · Annual prepayment available · ACH, check or card
           </p>
         </Reveal>
       </Container>

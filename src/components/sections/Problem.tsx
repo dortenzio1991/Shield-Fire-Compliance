@@ -1,22 +1,25 @@
-import { Check, X } from "lucide-react";
+import { Check } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { Reveal, RevealGroup, RevealItem } from "@/components/motion/Reveal";
 
-const doList = [
-  "Monthly visual inspection of sprinkler and standpipe systems",
-  "Signed logbook entry at the riser, kept at the building as FDNY requires",
-  "A same day report after every visit, with photos of each checkpoint and of the signed logbook",
-  "Same-day notice of any deficiency",
-  "Annual inspections, testing and repairs handled through Shield when you need them",
-];
-
-const neverList = [
-  "Miss a month without telling you",
-  "Quote work your building does not need",
-  "Skip a visit or log one that didn't happen",
-  "Sit on a deficiency",
-  "Find extra work to bill you for",
+const offers = [
+  {
+    title: "Monthly inspections",
+    body: "Sprinkler and standpipe, on a standing schedule, with a logbook entry every visit.",
+  },
+  {
+    title: "Same day reports",
+    body: "Photos of every checkpoint and of the logbook entry, in your inbox before the end of the day.",
+  },
+  {
+    title: "Deficiencies flagged fast",
+    body: "You hear about a problem the day we find it, with photos and a plain explanation.",
+  },
+  {
+    title: "Testing and repairs",
+    body: "Annual inspections, main drain, backflow and repair work, scheduled and managed through Shield on the same record.",
+  },
 ];
 
 export function Problem() {
@@ -29,85 +32,42 @@ export function Problem() {
           </Reveal>
           <Reveal delay={0.05}>
             <h2 className="mt-5 font-display text-3xl font-bold leading-tight tracking-tight text-navy sm:text-[2.6rem]">
-              Your building needs a monthly inspection. You need proof it
+              Most managers can&apos;t confirm the monthly inspection actually
               happened.
             </h2>
           </Reveal>
           <Reveal delay={0.1}>
             <p className="mt-5 font-body text-lg leading-relaxed text-slate">
-              Under NYC Fire Code 903.5, sprinkler systems must be inspected at
-              least monthly by an FDNY Certificate of Fitness holder, with
-              records kept. Too often the visit is late, skipped, or logged
-              without anyone showing up. Shield makes your monthly inspection
-              something you can check.
+              Your building probably already has a sprinkler company doing the
+              monthly. The question is whether you can prove it. Visits run late,
+              get skipped, or get logged without anyone on site, and you usually
+              find out when FDNY does.
             </p>
           </Reveal>
         </div>
 
-        {/* Comparison split */}
-        <div className="mt-14 grid gap-6 lg:grid-cols-2">
-          {/* What Shield Does — light card, gold checks */}
-          <Reveal y={20}>
-            <div className="h-full rounded-2xl border border-hairline bg-white p-8 shadow-card">
-              <div className="flex items-center gap-3">
-                <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-gold/15 ring-1 ring-gold/30">
-                  <Check size={18} strokeWidth={3} className="text-gold" />
+        <Reveal delay={0.1}>
+          <h3 className="mt-16 font-display text-2xl font-bold tracking-tight text-navy">
+            One company for the whole compliance picture.
+          </h3>
+        </Reveal>
+        <RevealGroup className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          {offers.map((o) => (
+            <RevealItem key={o.title}>
+              <div className="card card-hover h-full">
+                <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-navy">
+                  <Check size={20} strokeWidth={3} className="text-gold" />
                 </span>
-                <h3 className="font-display text-xl font-semibold text-navy">
-                  What Shield Does
-                </h3>
+                <h4 className="mt-5 font-display text-lg font-semibold text-navy">
+                  {o.title}
+                </h4>
+                <p className="mt-3 font-body text-[15px] leading-relaxed text-slate">
+                  {o.body}
+                </p>
               </div>
-              <RevealGroup className="mt-7 flex flex-col gap-4">
-                {doList.map((item) => (
-                  <RevealItem key={item} as="div">
-                    <div className="flex items-start gap-3">
-                      <Check
-                        size={18}
-                        strokeWidth={3}
-                        className="mt-0.5 shrink-0 text-gold"
-                      />
-                      <span className="font-body text-[15px] leading-snug text-navy">
-                        {item}
-                      </span>
-                    </div>
-                  </RevealItem>
-                ))}
-              </RevealGroup>
-            </div>
-          </Reveal>
-
-          {/* What Shield Will Never Do — Deep Navy panel, muted slashes */}
-          <Reveal y={20}>
-            <div className="relative h-full overflow-hidden rounded-2xl border border-white/10 bg-navy p-8 shadow-record">
-              <div className="relative">
-                <div className="flex items-center gap-3">
-                  <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-white/10 ring-1 ring-white/15">
-                    <X size={18} strokeWidth={3} className="text-paper/60" />
-                  </span>
-                  <h3 className="font-display text-xl font-semibold text-paper">
-                    What Shield Will Never Do
-                  </h3>
-                </div>
-                <RevealGroup className="mt-7 flex flex-col gap-4">
-                  {neverList.map((item) => (
-                    <RevealItem key={item} as="div">
-                      <div className="flex items-start gap-3">
-                        <X
-                          size={18}
-                          strokeWidth={3}
-                          className="mt-0.5 shrink-0 text-paper/40"
-                        />
-                        <span className="font-body text-[15px] leading-snug text-paper/75">
-                          {item}
-                        </span>
-                      </div>
-                    </RevealItem>
-                  ))}
-                </RevealGroup>
-              </div>
-            </div>
-          </Reveal>
-        </div>
+            </RevealItem>
+          ))}
+        </RevealGroup>
       </Container>
     </section>
   );

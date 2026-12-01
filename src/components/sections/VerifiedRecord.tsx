@@ -20,7 +20,7 @@ const logs: Log[] = [
 
 export function VerifiedRecord() {
   return (
-    <section className="bg-deep-navy py-20 text-paper sm:py-28">
+    <section id="record" className="bg-deep-navy py-20 text-paper sm:py-28">
       <Container>
         <div className="grid items-center gap-14 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
           {/* Left — copy */}

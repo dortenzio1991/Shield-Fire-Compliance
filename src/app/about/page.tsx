@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Container } from "@/components/ui/Container";
 import { PageHero } from "@/components/ui/PageHero";
-import { Trust } from "@/components/sections/Trust";
 import { CtaBand } from "@/components/sections/CtaBand";
 import { Reveal } from "@/components/motion/Reveal";
 import { site } from "@/lib/site";
@@ -9,7 +8,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Shield Fire Compliance gives NYC property managers and boards a monthly sprinkler and standpipe inspection they can verify, and one accountable company for testing and repairs.",
+    "Shield Fire Compliance is a Brooklyn company keeping NYC sprinkler and standpipe systems compliant, and proving it every month.",
 };
 
 export default function AboutPage() {
@@ -17,74 +16,38 @@ export default function AboutPage() {
     <>
       <PageHero
         eyebrow="About"
-        title="Built because managers couldn&apos;t prove the inspection happened."
-        intro="Shield exists so property managers and boards get a monthly inspection they can verify, and one accountable company for everything that follows."
+        title="Built to be the vendor you never have to chase."
+        intro="Shield Fire Compliance is a Brooklyn company serving buildings in all five boroughs. We do one thing: keep your sprinkler and standpipe systems compliant, and prove it every month."
       />
 
-      <section className="bg-paper py-20 sm:py-24">
-        <Container>
-          <div className="grid gap-12 md:grid-cols-2">
-            <Reveal y={18}>
-              <div>
-                <span className="eyebrow">The problem</span>
-                <h2 className="mt-5 font-display text-2xl font-bold tracking-tight text-navy sm:text-3xl">
-                  The visit you can&apos;t confirm.
-                </h2>
-                <p className="mt-5 font-body text-[17px] leading-relaxed text-slate">
-                  Most buildings already have a sprinkler company doing the
-                  monthly. Many do good work. But too often the visit is late,
-                  skipped, or logged without anyone on site, and the manager has
-                  no way to tell.
-                </p>
-              </div>
-            </Reveal>
-            <Reveal y={18}>
-              <div>
-                <span className="eyebrow">Our answer</span>
-                <h2 className="mt-5 font-display text-2xl font-bold tracking-tight text-navy sm:text-3xl">
-                  A record you can check.
-                </h2>
-                <p className="mt-5 font-body text-[17px] leading-relaxed text-slate">
-                  Every visit gets a logbook entry on site and a photo verified
-                  report the same day. When testing or repairs are needed, we
-                  handle them through Shield and keep them on the same record.
-                </p>
-              </div>
-            </Reveal>
-          </div>
-        </Container>
-      </section>
-
-      {/* Founder */}
-      <section className="border-t border-hairline bg-white py-20 sm:py-24">
+      <section className="bg-white py-20 sm:py-24">
         <Container>
           <div className="mx-auto max-w-4xl">
             <span className="eyebrow">The founder</span>
             <div className="mt-8 grid gap-8 sm:grid-cols-[auto_1fr] sm:gap-10">
-              {/*
-                TODO: replace the initials placeholder below with Alex's
-                headshot. Drop the file at public/team/alex-dortenzio.jpg and
-                swap this block for a next/image, e.g.:
-                <Image src="/team/alex-dortenzio.jpg" alt="Alex Dortenzio" ... />
-              */}
+              {/* TODO: swap for Alex's headshot at public/team/alex-dortenzio.jpg */}
               <div
                 aria-label="Headshot placeholder for Alex Dortenzio"
-                className="flex h-32 w-32 shrink-0 items-center justify-center rounded-2xl bg-navy font-display text-4xl font-bold tracking-tight text-gold ring-1 ring-navy/10"
+                className="flex h-32 w-32 shrink-0 items-center justify-center rounded-2xl bg-navy font-display text-4xl font-bold tracking-tight text-gold"
               >
                 AD
               </div>
-              <div>
+              <Reveal>
                 <h2 className="font-display text-2xl font-bold tracking-tight text-navy">
                   Alex Dortenzio, Founder
                 </h2>
                 <p className="mt-4 font-body text-[17px] leading-relaxed text-slate">
                   Alex holds FDNY Certificates of Fitness for sprinklers and
                   standpipes and performs Shield&apos;s inspections himself.
-                  Before Shield, he spent his career in B2B operations and
-                  account management, most recently as Director of Demand
-                  Platform Operations at OpenX. He started Shield to give
-                  property managers a monthly inspection they can actually
-                  verify.
+                  Before Shield, he spent his career in B2B operations and account
+                  management, most recently as Director of Demand Platform
+                  Operations at OpenX, where his job was making sure the work got
+                  done and the client could see it.
+                </p>
+                <p className="mt-4 font-body text-[17px] leading-relaxed text-slate">
+                  He started Shield after hearing the same complaint from property
+                  managers over and over: vendors who are hard to reach, missed
+                  visits, and no way to confirm the inspection happened.
                 </p>
                 <p className="mt-5 font-body text-[15px] leading-relaxed text-slate">
                   Fully insured. Certificate of insurance available on request.
@@ -98,13 +61,12 @@ export default function AboutPage() {
                     {site.email}
                   </a>
                 </p>
-              </div>
+              </Reveal>
             </div>
           </div>
         </Container>
       </section>
 
-      <Trust />
       <CtaBand />
     </>
   );

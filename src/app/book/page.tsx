@@ -5,7 +5,7 @@ import { BookingForm } from "@/components/BookingForm";
 import { Reveal } from "@/components/motion/Reveal";
 
 export const metadata: Metadata = {
-  title: "Book an inspection",
+  title: "Book a free walkthrough",
   description:
     "Book a free walkthrough of your sprinkler and standpipe systems. Tell us about your site and we confirm scope and pricing within one business day.",
 };
@@ -13,18 +13,18 @@ export const metadata: Metadata = {
 const afterSteps = [
   {
     n: "1",
-    title: "Confirm",
-    body: "We confirm scope and your monthly rate by email within one business day.",
+    title: "We confirm a time",
+    body: "We reach out within one business day to set your walkthrough.",
   },
   {
     n: "2",
-    title: "Schedule",
-    body: "We set a standing monthly visit window.",
+    title: "Free walkthrough",
+    body: "We look at your riser room and systems, and check where your record stands.",
   },
   {
     n: "3",
-    title: "Inspect and report",
-    body: "We inspect, sign the logbook on site, and email your photo-verified report.",
+    title: "Written proposal",
+    body: "A clear monthly rate and any testing your building needs. You only pay once you decide to start.",
   },
 ];
 
@@ -32,9 +32,9 @@ export default function BookPage() {
   return (
     <>
       <PageHero
-        eyebrow="Book an inspection"
-        title="Tell us about your site."
-        intro="Fill in the details below and we'll confirm scope, pricing, and scheduling within one business day. We start with a free walkthrough of your riser room and a written proposal."
+        eyebrow="Free walkthrough"
+        title="Book a free walkthrough."
+        intro="Tell us about your building and we will confirm a time within one business day. The walkthrough is free, and you get a written proposal afterward."
       />
 
       <section className="bg-paper py-20 sm:py-24">
