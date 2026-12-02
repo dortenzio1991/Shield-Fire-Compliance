@@ -9,13 +9,13 @@ import { Reveal } from "@/components/motion/Reveal";
 export const metadata: Metadata = {
   title: "How it works",
   description:
-    "How Shield runs your monthly inspection: schedule, inspect on site under an FDNY Certificate of Fitness, sign the logbook, and send a photo-verified report after every visit.",
+    "How Shield works: a free walkthrough, a written proposal, monthly inspections by an FDNY Certificate of Fitness holder, and a photo verified report the same day.",
 };
 
 const guarantees = [
-  "Photos of every checkpoint and of the signed logbook",
+  "Photos of every checkpoint and of the logbook entry",
   "Pass or fail recorded for every checkpoint",
-  "A report emailed after every visit, alongside the signed logbook kept on site",
+  "A report emailed the same day, with the logbook kept on site as FDNY requires",
   "Same-day deficiency notice",
 ];
 

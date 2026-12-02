@@ -1,0 +1,87 @@
+{
+  "effective": "December 1, 2026",
+  "privacy": {
+    "title": "Privacy Policy",
+    "intro": "This Privacy Policy explains how Shield Fire Compliance LLC (\"Shield,\" \"we,\" \"us\") collects, uses and shares information when you visit shieldfirecompliance.com, contact us, or use our services. By using this website, you agree to the practices described here.",
+    "sections": [
+      { "h": "Information we collect", "p": [
+        "Information you give us. When you request a walkthrough, ask for vendor documents, or contact us by email or phone, we collect what you provide, such as your name, email address, phone number, company, role, building address, the service you need, any FDNY violation or summons number and hearing date, and any notes you include.",
+        "Service records. When we provide services to a building, we create inspection records, reports and photographs of fire protection systems and logbook entries. These records relate to the building and may include the names and contact details of the people we work with there.",
+        "Website usage. Our hosting provider gives us aggregated analytics about how the site is used, such as pages viewed, referring sites, device and browser type, and general location at the country level. We use this only to understand and improve the website."
+      ]},
+      { "h": "How we use information", "p": [
+        "We use the information we collect to respond to your requests, schedule walkthroughs and inspections, prepare proposals, provide and document our services, send reports and invoices, keep records required by the NYC Fire Code and FDNY rules, improve our website and services, and protect our legal rights."
+      ]},
+      { "h": "How we share information", "p": [
+        "We do not sell your personal information. We share information only as follows:",
+        "With service providers that help us run the business, such as website hosting, form processing, email, inspection reporting software and accounting. They may use the information only to provide services to us.",
+        "With licensed contractors who perform testing, maintenance or repair work that you have approved, limited to what they need to do that work.",
+        "With the Fire Department of the City of New York or other authorities when the law requires it, including reporting defects that remain uncorrected as FDNY rules require of Certificate of Fitness holders.",
+        "With your consent, or in connection with a merger, sale or transfer of our business."
+      ]},
+      { "h": "How long we keep information", "p": [
+        "We keep information for as long as needed for the purposes above. Inspection records are kept for at least as long as the NYC Fire Code and FDNY rules require, and longer where needed for our legal, accounting or insurance obligations."
+      ]},
+      { "h": "Security", "p": [
+        "We use reasonable administrative, technical and physical safeguards to protect information. No method of transmission or storage is completely secure, so we cannot guarantee absolute security."
+      ]},
+      { "h": "Your choices", "p": [
+        "You may ask us to access, correct or delete personal information we hold about you by emailing alex@shieldfirecompliance.com. Some records may need to be kept to meet legal or regulatory requirements. You can stop receiving marketing emails from us at any time by replying to let us know."
+      ]},
+      { "h": "Children", "p": [
+        "This website is intended for businesses and is not directed to children under 13. We do not knowingly collect personal information from children."
+      ]},
+      { "h": "Changes to this policy", "p": [
+        "We may update this policy from time to time. The effective date at the top of this page shows when it was last changed."
+      ]},
+      { "h": "Contact us", "p": [
+        "Shield Fire Compliance LLC, Brooklyn, New York. Email alex@shieldfirecompliance.com or call (929) 412\u20111143."
+      ]}
+    ]
+  },
+  "terms": {
+    "title": "Terms of Use",
+    "intro": "These Terms of Use govern your use of shieldfirecompliance.com, which is operated by Shield Fire Compliance LLC (\"Shield,\" \"we,\" \"us\"). By using this website, you agree to these terms. If you do not agree, please do not use the site.",
+    "sections": [
+      { "h": "About this website", "p": [
+        "This website provides general information about our services. It is not legal, engineering or code compliance advice for any particular building, and using it does not create a client relationship."
+      ]},
+      { "h": "Services are governed by a written agreement", "p": [
+        "We provide services only under a signed written agreement. If anything on this website conflicts with that agreement, the agreement controls. Submitting a request through this website does not obligate you or us to enter into an agreement."
+      ]},
+      { "h": "Pricing", "p": [
+        "Prices shown on this website are starting prices for reference only. Your actual price is set in a written proposal after a walkthrough of your building. Prices and services may change without notice."
+      ]},
+      { "h": "Sample materials", "p": [
+        "Sample reports and other examples on this website are for illustration. Actual reports reflect the conditions found at each building on each visit."
+      ]},
+      { "h": "Your compliance responsibilities", "p": [
+        "Building owners remain responsible for their building's compliance with the NYC Fire Code, FDNY rules and other applicable laws. Our services are designed to support that compliance, but we do not guarantee the outcome of any FDNY inspection, violation, summons or hearing."
+      ]},
+      { "h": "Acceptable use", "p": [
+        "You agree not to misuse this website, including by submitting false information, interfering with its operation, attempting to gain unauthorized access, or using it for any unlawful purpose."
+      ]},
+      { "h": "Intellectual property", "p": [
+        "The content on this website, including text, graphics, logos and sample materials, belongs to Shield or its licensors. You may view and print it for your own business purposes, but you may not copy, modify or distribute it without our written permission."
+      ]},
+      { "h": "Third party links", "p": [
+        "This website may link to sites we do not control. We are not responsible for their content or practices."
+      ]},
+      { "h": "Disclaimer", "p": [
+        "This website and its content are provided \"as is\" and \"as available,\" without warranties of any kind, express or implied, to the fullest extent permitted by law."
+      ]},
+      { "h": "Limitation of liability", "p": [
+        "To the fullest extent permitted by law, Shield will not be liable for any indirect, incidental, special or consequential damages arising from your use of this website. Our liability for services is governed solely by the written agreement for those services."
+      ]},
+      { "h": "Governing law", "p": [
+        "These terms are governed by the laws of the State of New York, without regard to its conflict of law rules. Any dispute about this website will be resolved in the state or federal courts located in New York."
+      ]},
+      { "h": "Changes to these terms", "p": [
+        "We may update these terms from time to time. The effective date at the top of this page shows when they were last changed. Continued use of the website means you accept the updated terms."
+      ]},
+      { "h": "Contact us", "p": [
+        "Shield Fire Compliance LLC, Brooklyn, New York. Email alex@shieldfirecompliance.com or call (929) 412\u20111143."
+      ]}
+    ]
+  }
+}

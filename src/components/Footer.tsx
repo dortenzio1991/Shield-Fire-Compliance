@@ -86,8 +86,14 @@ export function Footer() {
         </div>
 
         <div className="mt-14 flex flex-col gap-4 border-t border-white/10 pt-6 sm:flex-row sm:items-center sm:justify-between">
-          <span className="font-body text-xs text-paper/50">
-            © {year} {site.name}. All rights reserved.
+          <span className="flex flex-wrap items-center gap-x-5 gap-y-2 font-body text-xs text-paper/50">
+            <span>© {year} {site.name}. All rights reserved.</span>
+            <Link href="/privacy" className="transition-colors hover:text-gold">
+              Privacy Policy
+            </Link>
+            <Link href="/terms" className="transition-colors hover:text-gold">
+              Terms of Use
+            </Link>
           </span>
           <span className="font-mono text-xs uppercase tracking-eyebrow text-paper/45">
             REC · <span className="text-gold">VERIFIED</span> · ON RECORD

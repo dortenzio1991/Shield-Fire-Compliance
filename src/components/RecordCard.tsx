@@ -95,9 +95,9 @@ export function RecordCard({
         <div className="mt-5 flex items-center justify-between font-mono text-[11px] text-paper/45">
           <span className="inline-flex items-center gap-1.5">
             <Camera size={12} className="text-gold/80" />
-            Photos: 12, incl. signed logbook
+            Photos: 12, incl. logbook entry
           </span>
-          <span>Sent after visit</span>
+          <span>Sent same day</span>
         </div>
       </div>
     </div>

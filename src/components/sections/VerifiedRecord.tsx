@@ -40,9 +40,9 @@ export function VerifiedRecord() {
             </Reveal>
             <Reveal delay={0.1}>
               <p className="mt-5 max-w-lg font-body text-lg leading-relaxed text-paper/70">
-                Photographed. Signed on site. In your inbox the same day.
+                Photographed. Logged on site. In your inbox the same day.
                 Each checkpoint is marked pass or fail with a photo, and the
-                signed logbook is photographed too, so you can see exactly what
+                logbook entry is photographed too, so you can see exactly what
                 was checked.
               </p>
             </Reveal>
@@ -51,7 +51,7 @@ export function VerifiedRecord() {
               <dl className="mt-9 grid grid-cols-2 gap-6">
                 {[
                   { icon: Camera, k: "Photo verified", v: "Every visit" },
-                  { icon: Check, k: "Signed on site", v: "Every logbook" },
+                  { icon: Check, k: "Logged on site", v: "Every visit" },
                 ].map(({ icon: Icon, k, v }) => (
                   <div key={k}>
                     <Icon size={18} className="text-gold" />
@@ -91,8 +91,8 @@ export function VerifiedRecord() {
               {/* meta bar */}
               <div className="border-b border-white/10 bg-white/[0.02] px-5 py-3 font-mono text-[11px] text-paper/55">
                 <span>
-                  Site: Sample building, Brooklyn · FDNY C of F S-12 #93607281 ·
-                  S-13 #93635076
+                  Site: Sample building, Brooklyn · FDNY C of F #93607281 ·
+                  #93635076
                 </span>
               </div>
 
@@ -131,7 +131,7 @@ export function VerifiedRecord() {
               {/* photo strip */}
               <div className="flex items-center gap-1.5 border-t border-white/10 bg-white/[0.02] px-5 py-2.5 font-mono text-[11px] text-paper/55">
                 <Camera size={12} className="text-gold/80" />
-                Photos: 12 · Logbook signed and photographed
+                Photos: 12 · Logbook entry photographed
               </div>
 
               {/* footer */}
