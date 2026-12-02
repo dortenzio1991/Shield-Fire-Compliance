@@ -1,3 +1,5 @@
+import Image from "next/image";
+import headshot from "@/assets/team/alex-dortenzio.jpg";
 import type { Metadata } from "next";
 import { Container } from "@/components/ui/Container";
 import { PageHero } from "@/components/ui/PageHero";
@@ -25,13 +27,12 @@ export default function AboutPage() {
           <div className="mx-auto max-w-4xl">
             <span className="eyebrow">The founder</span>
             <div className="mt-8 grid gap-8 sm:grid-cols-[auto_1fr] sm:gap-10">
-              {/* TODO: swap for Alex's headshot at public/team/alex-dortenzio.jpg */}
-              <div
-                aria-label="Headshot placeholder for Alex Dortenzio"
-                className="flex h-32 w-32 shrink-0 items-center justify-center rounded-2xl bg-navy font-display text-4xl font-bold tracking-tight text-gold"
-              >
-                AD
-              </div>
+          <Image
+            src={headshot}
+            alt="Alex Dortenzio, founder of Shield Fire Compliance"
+            sizes="128px"
+            className="h-36 w-32 shrink-0 rounded-2xl object-cover ring-1 ring-navy/10"
+          />
               <Reveal>
                 <h2 className="font-display text-2xl font-bold tracking-tight text-navy">
                   Alex Dortenzio, Founder

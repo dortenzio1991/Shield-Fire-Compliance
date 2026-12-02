@@ -1,3 +1,5 @@
+import Image from "next/image";
+import headshot from "@/assets/team/alex-dortenzio.jpg";
 import { Container } from "@/components/ui/Container";
 import { Reveal } from "@/components/motion/Reveal";
 
@@ -6,13 +8,12 @@ export function Founder() {
     <section className="border-y border-hairline bg-white py-20 sm:py-24">
       <Container>
         <div className="grid items-center gap-10 sm:grid-cols-[auto_1fr] sm:gap-14">
-          {/* TODO: swap for Alex's headshot at public/team/alex-dortenzio.jpg */}
-          <div
-            aria-label="Headshot placeholder for Alex Dortenzio"
-            className="flex h-40 w-36 shrink-0 items-center justify-center rounded-2xl bg-navy font-display text-4xl font-bold tracking-tight text-gold"
-          >
-            AD
-          </div>
+          <Image
+            src={headshot}
+            alt="Alex Dortenzio, founder of Shield Fire Compliance"
+            sizes="160px"
+            className="h-44 w-40 shrink-0 rounded-2xl object-cover ring-1 ring-navy/10"
+          />
           <Reveal>
             <span className="eyebrow">Why I started Shield</span>
             <blockquote className="mt-5 font-display text-2xl font-medium leading-snug text-navy sm:text-[1.7rem]">
