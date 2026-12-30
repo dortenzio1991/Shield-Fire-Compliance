@@ -8,7 +8,7 @@ import { Reveal } from "@/components/motion/Reveal";
 export const metadata: Metadata = {
   title: "Pricing",
   description:
-    "Published starting prices for monthly sprinkler and standpipe inspections across all five NYC boroughs. From $99 per month. Final price after a free walkthrough.",
+    "Published starting prices for monthly sprinkler and standpipe inspections across all five NYC boroughs. From $110 per month. Final price after a free walkthrough.",
 };
 
 const faqs = [

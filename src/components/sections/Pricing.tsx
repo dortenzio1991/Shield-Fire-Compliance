@@ -21,7 +21,7 @@ export const tiers: Tier[] = [
   {
     name: "Sprinkler",
     priceLabel: "Starting at",
-    price: "$99",
+    price: "$110",
     unit: "per month",
     descriptor: "Single sprinkler riser",
     features: [
@@ -37,7 +37,7 @@ export const tiers: Tier[] = [
   {
     name: "Sprinkler and standpipe",
     priceLabel: "Starting at",
-    price: "$125",
+    price: "$150",
     unit: "per month",
     descriptor: "Single riser plus standpipe",
     features: [

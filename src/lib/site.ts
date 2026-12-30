@@ -12,7 +12,7 @@ export const site = {
   s12: "93607281",
   s13: "93635076",
   description:
-    "Monthly fire sprinkler and standpipe inspections across all five NYC boroughs by an FDNY Certificate of Fitness holder, with a photo verified report the same day. Annual inspections, testing and repairs handled through Shield. From $99 per month.",
+    "Monthly fire sprinkler and standpipe inspections across all five NYC boroughs by an FDNY Certificate of Fitness holder, with a photo verified report the same day. Annual inspections, testing and repairs handled through Shield. From $110 per month.",
 } as const;
 
 export const nav = [

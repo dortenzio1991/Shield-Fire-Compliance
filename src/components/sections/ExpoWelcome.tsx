@@ -101,7 +101,7 @@ export function ExpoWelcome() {
             Expo offer: get your first month free on one building.
           </p>
           <p className="mt-2 font-body text-[15px] leading-relaxed text-slate">
-            Monthly service starts at $99 per building across all five boroughs.
+            Monthly service starts at $110 per building across all five boroughs.
           </p>
         </div>
 
